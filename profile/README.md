@@ -1,4 +1,8 @@
-SKYZ Security Cybersecurity Research · Development · Open Source
+🛡️ SKYZ SECURITY
+Research • Develop • Secure
+Welcome to SKYZ Security.
+
+We focus on cybersecurity research, security tool development, automation, and open-source projects. Our aim is to explore security challenges, build useful tools, and contribute to a more secure digital environment.
 
 SKYZ Security is a cybersecurity organization focused on security research, developing tools, and exploring ways to improve digital security.
 
