@@ -1,12 +1,25 @@
-## Hi there 👋
+SKYZ Security Cybersecurity Research · Development · Open Source
 
-<!--
+SKYZ Security is a cybersecurity organization focused on security research, developing tools, and exploring ways to improve digital security.
 
-**Here are some ideas to get you started:**
+Our goal is to create practical security solutions, share knowledge, and contribute to the cybersecurity community through open-source development and research.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Focus Areas Security Research — Exploring vulnerabilities, attack surfaces, and emerging security challenges. Tool Development — Building utilities and tools for security testing and analysis. Application Security — Researching web application security and common vulnerabilities. Automation — Developing scripts and tools to simplify security-related tasks. Open Source — Publishing projects and resources for the wider security community. Technologies Python JavaScript Go Bash Linux Networking Git
+
+Projects Our repositories contain projects related to:
+
+Cybersecurity tools and utilities Security research and experimentation Automation scripts Educational resources Open-source development Check out our repositories to see what we're working on.
+
+Contributions Contributions and collaboration are welcome. If you're interested in cybersecurity, development, or security research, feel free to explore our projects and contribute.
+
+Before submitting changes, please review the contribution guidelines in the relevant repository.
+
+Responsible Use All projects are intended for educational purposes, defensive security, and authorized testing.
+
+We support responsible vulnerability research and encourage users to follow applicable laws and ethical security practices.
+
+Contact GitHub: @SkyzSecurity
+
+SKYZ Security
+
+Research. Develop. Secure.
